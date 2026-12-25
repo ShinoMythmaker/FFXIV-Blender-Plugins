@@ -164,28 +164,6 @@
             "archive_url": "https://github.com/Arrenval/Yet-Another-Addon/releases/download/v1.0.5/Yet.Another.Addon.v1.0.5.zip",
             "archive_size": 218155,
             "archive_hash": "sha256:080ec76922b0eeb45c49d4be358a774d937061ce9795b24fca643804a95b506d"
-        },
-        {
-            "schema_version": "1.0.0",
-            "id": "bustomize",
-            "name": "bustomize",
-            "tagline": "customize+ to blender plugin",
-            "version": "1.1.4",
-            "type": "add-on",
-            "maintainer": "sleepybnuuy",
-            "license": [
-                "SPDX:GPL-3.0-or-later"
-            ],
-            "blender_version_min": "4.2.0",
-            "blender_version_max": "6.0.0",
-            "website": "https://github.com/sleepybnuuy/bustomize/",
-            "permissions": {},
-            "tags": [
-                "Rigging"
-            ],
-            "archive_url": "https://github.com/sleepybnuuy/bustomize/releases/download/v1.1.4/bustomize-v1.1.4.zip",
-            "archive_size": 6260,
-            "archive_hash": "sha256:32909a8a94c31e822577dfc441bd7e0772a6ba3aaa990cae50abce04cc81f9a1"
         }
     ]
 }
